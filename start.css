@@ -1,0 +1,238 @@
+/* Reset basic styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f7f4ef; /* Light background matching the image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* 1. Review Summary Card (Matching the image layout) */
+.review-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 550px;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+  color: #70001e; /* Deep maroon/burgundy color */
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.rating-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.rating-score {
+  font-size: 42px;
+  font-weight: 800;
+  color: #222;
+}
+
+.stars {
+  color: #ffc107; /* Bright yellow stars */
+  font-size: 18px;
+  display: flex;
+  gap: 3px;
+}
+
+.rating-count {
+  color: #666;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.rating-subtext {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.rating-subtext strong {
+  color: #222;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background: #eaeaea;
+  margin-bottom: 25px;
+}
+
+.share-text {
+  color: #444;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* Start Your Review Button */
+.start-review-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #70001e; /* Maroon color matching image */
+  color:#000;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(112, 0, 30, 0.2);
+}
+
+.start-review-btn:hover {
+  background-color: #500015;
+  transform: translateY(-2px);
+}
+
+/* 2. Review Modal Popup Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1000;
+}
+
+/* Opens modal when button with href="#review-modal" is clicked */
+.modal-overlay:target {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-card {
+  background: #ffffff;
+  width: 90%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #888;
+  font-size: 28px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+.form-title {
+  color: #70001e;
+  font-size: 22px;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.form-subtitle {
+  color: #666;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input, 
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+  border-color: #70001e;
+}
+
+/* Interactive Star Rating in Form */
+.star-rating-input {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  font-size: 26px;
+}
+
+.star-rating-input input {
+  display: none;
+}
+
+.star-rating-input label {
+  color: #ccc;
+  cursor: pointer;
+  margin: 0 2px;
+}
+
+.star-rating-input input:checked ~ label,
+.star-rating-input label:hover,
+.star-rating-input label:hover ~ label {
+  color: #ffc107;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #70001e;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #500015;
+}

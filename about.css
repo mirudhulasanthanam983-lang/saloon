@@ -1,0 +1,203 @@
+/* ==========================================
+   1. Import Google Fonts & Basic Reset
+   ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #faf6f0; /* Warm Luxury Cream */
+  color: #333333;
+  line-height: 1.6;
+  padding-bottom: 60px;
+}
+
+/* Base Headings */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* ==========================================
+   2. Navbar Styling
+   ========================================== */
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 15px 0;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #555555;
+  font-weight: 500;
+  font-size: 1rem;
+  text-transform: capitalize;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #ffffff;
+  background-color: #800020; /* Royal Maroon */
+}
+
+/* ==========================================
+   3. Service Cards Container & Grid
+   ========================================== */
+/* Wraps all service cards into a responsive grid */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  width: 90%;
+  max-width: 800px;
+  margin: 20px auto;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0e6df;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(128, 0, 32, 0.12);
+}
+
+.service-card h2 {
+  color: #800020;
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.service-card h2::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 2px;
+  background-color: #b8860b; /* Accent Gold */
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+.service-card p {
+  color: #555555;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Book Now Button Styling */
+.service-card .btn {
+  align-self: flex-start;
+  display: inline-block;
+  background-color: #800020;
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.service-card .btn:hover {
+  background-color: #b8860b;
+  transform: scale(1.03);
+}
+
+/* ==========================================
+   4. FAQ Section Styling
+   ========================================== */
+.faq-section {
+  width: 90%;
+  max-width: 800px;
+  margin: 50px auto 20px auto;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.faq-section h1 {
+  text-align: center;
+  color: #800020;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-item h3 {
+  color: #2c2c2c;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.faq-item p {
+  color: #666666;
+  font-size: 0.95rem;
+  padding-left: 10px;
+}
+
+/* ==========================================
+   5. Mobile Responsiveness
+   ========================================== */
+@media (max-width: 600px) {
+  .navbar ul {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .navbar ul li a {
+    font-size: 0.85rem;
+    padding: 6px 12px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .service-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .faq-section {
+    padding: 25px 18px;
+  }
+}

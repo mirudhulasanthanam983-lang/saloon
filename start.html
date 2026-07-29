@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews & Ratings</title>
+  <link rel="stylesheet" href="start.css">
+  <!-- FontAwesome Icons for Edit/Pencil icon & Stars -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Reviews Summary Card (as per image) -->
+  <div class="review-card">
+    <h2 class="card-title">Reviews & Ratings</h2>
+    
+    <div class="rating-box">
+      <span class="rating-score">5.0</span>
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <span class="rating-count">44 Ratings</span>
+    </div>
+
+    <p class="rating-subtext">
+      Jd rating index based on <strong>44 ratings</strong> across the web
+    </p>
+
+    <hr class="divider">
+
+    <p class="share-text">Share your experience with us</p>
+
+    <!-- Start your Review Button (Triggers Popup Modal) -->
+    <a href="#review-modal" class="start-review-btn">
+      <i class="fa-regular fa-pen-to-square"></i> Start your Review
+    </a>
+  </div>
+
+  <!-- Review Form Popup (Modal) -->
+  <div id="review-modal" class="modal-overlay">
+    <div class="modal-card">
+      <!-- Close Button -->
+      <a href="#" class="close-btn">&times;</a>
+
+      <h2 class="form-title">Write a Review</h2>
+      <p class="form-subtitle">Your feedback helps us improve!</p>
+
+      <form class="review-form">
+        <!-- Name Input -->
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name" required>
+        </div>
+
+        <!-- Star Rating Selection -->
+        <div class="form-group">
+          <label>Your Rating</label>
+          <div class="star-rating-input">
+            <input type="radio" id="star5" name="rating" value="5" required/><label for="star5" title="5 stars">★</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">★</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">★</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">★</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star">★</label>
+          </div>
+        </div>
+
+        <!-- Feedback Textarea -->
+        <div class="form-group">
+          <label>Your Review</label>
+          <textarea rows="4" placeholder="Tell us about your experience..." required></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn">Submit Review</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

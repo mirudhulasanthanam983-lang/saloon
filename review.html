@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews Gallery</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./review.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="./about.html">overview</a></li>
+      <li><a href="./services.html">Services</a></li>
+      <li><a href="./gallery.html">Gallery</a></li>
+      <li><a href="./review.html" class="active">review</a></li>
+    </ul>
+  </nav>
+
+  <section class="reviews-container">
+    <h2 class="section-title">What Our Customers Say</h2>
+
+    <div class="reviews-grid">
+      <!-- Image 1 -->
+      <div class="review-card">
+        <img src="review1.jpeg" alt="Anjali Singh Review" loading="lazy">
+      </div>
+
+      <!-- Image 2 -->
+      <div class="review-card">
+        <img src="review2.jpeg" alt="Priya Sharma Review" loading="lazy">
+      </div>
+
+      <!-- Image 3 -->
+      <div class="review-card">
+        <img src="review3.jpeg" alt="Saigeetha Sridharan Review" loading="lazy">
+      </div>
+
+      <!-- Image 4 -->
+      <div class="review-card">
+        <img src="review4.jpeg" alt="Sheela Sri Review" loading="lazy">
+      </div>
+
+      <!-- Image 5 -->
+      <div class="review-card">
+        <img src="review5.jpeg" alt="Siri Srinivas Review" loading="lazy">
+      </div>
+
+      <!-- Image 6 -->
+      <div class="review-card">
+        <img src="review6.jpeg" alt="Viji Thra.p Review" loading="lazy">
+      </div>
+
+      <!-- Image 7 -->
+      <div class="review-card">
+        <img src="review7.jpeg" alt="Amuthan Review" loading="lazy">
+      </div>
+
+      <!-- Image 8 -->
+      <div class="review-card">
+        <img src="review8.jpeg" alt="Saranya Natesan Review" loading="lazy">
+      </div>
+
+      <!-- Image 9 -->
+      <div class="review-card">
+        <img src="review9.jpeg" alt="Anbu Rajendran Review" loading="lazy">
+      </div>
+
+      <!-- Image 10 -->
+      <div class="review-card">
+        <img src="review10.jpeg" alt="Sumathi Sumi Review" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews & Ratings Main Card -->
+  <div class="review-header-card">
+    
+    <!-- Top Header -->
+    <h2 class="review-title">Reviews & Ratings</h2>
+    
+    <!-- Score & Stars Block -->
+    <div class="rating-box">
+      <span class="rating-score">5.0</span>
+      <div class="star-rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <span class="rating-count">44 Ratings</span>
+    </div>
+
+    <!-- Subtitle / Source info -->
+    <p class="rating-subtext">
+      Jd rating index based on <strong>44 ratings</strong> across the web
+    </p>
+
+    <!-- Divider Line -->
+    <hr class="divider">
+
+    <!-- Action Section: Start Your Review -->
+    <div class="action-section">
+      <span class="action-text">Share your experience with us</span>
+      
+      <!-- Connected button to trigger Modal (#review-modal) -->
+      <a href="#review-modal" class="review-btn">
+        <i class="fa-regular fa-pen-to-square"></i> Start your Review
+      </a>
+    </div>
+
+  </div>
+
+  <!-- ================= POPUP REVIEW FORM MODAL ================= -->
+  <div id="review-modal" class="modal-overlay">
+    <div class="modal-card">
+      <!-- Close Button -->
+      <a href="#" class="close-btn">&times;</a>
+
+      <h2 class="form-title">Write a Review</h2>
+      <p class="form-subtitle">Your feedback helps us improve!</p>
+
+      <form class="review-form">
+        <!-- Name Input -->
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name" required>
+        </div>
+
+        <!-- Star Rating Input -->
+        <div class="form-group">
+          <label>Your Rating</label>
+          <div class="star-rating-input">
+            <input type="radio" id="star5" name="rating" value="5" required/><label for="star5">★</label>
+            <input type="radio" id="star4" name="rating" value="4" /><label for="star4">★</label>
+            <input type="radio" id="star3" name="rating" value="3" /><label for="star3">★</label>
+            <input type="radio" id="star2" name="rating" value="2" /><label for="star2">★</label>
+            <input type="radio" id="star1" name="rating" value="1" /><label for="star1">★</label>
+          </div>
+        </div>
+
+        <!-- Review Input -->
+        <div class="form-group">
+          <label>Your Review</label>
+          <textarea rows="4" placeholder="Tell us about your experience..." required></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn">Submit Review</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,309 @@
+/* ==========================================
+   1. Google Fonts & Base Resets
+   ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdfbf7;
+  color: #333333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Base Keyframe Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(184, 134, 11, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(184, 134, 11, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(184, 134, 11, 0);
+  }
+}
+
+/* ==========================================
+   2. Sticky Navbar Styling
+   ========================================== */
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 15px 0;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #555555;
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-transform: capitalize;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #ffffff;
+  background-color: #800020; /* Royal Maroon */
+}
+
+/* ==========================================
+   3. Common Section Titles
+   ========================================== */
+.gallery-title, 
+.section-title, 
+.header h1 {
+  text-align: center;
+  color: #800020;
+  font-size: 2.2rem;
+  margin: 40px 0 10px 0;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.header p {
+  text-align: center;
+  color: #777;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+/* ==========================================
+   4. Bridal Gallery Grid & Animations
+   ========================================== */
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.bridal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-bottom: 60px;
+}
+
+.bridal-card {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.bridal-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(128, 0, 32, 0.15);
+}
+
+.image-wrapper {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  position: relative;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.bridal-card:hover .image-wrapper img {
+  transform: scale(1.1);
+}
+
+/* ==========================================
+   5. Advanced Skincare Treatment Section
+   ========================================== */
+.treatment-section {
+  background-color: #f7f1e9;
+  padding: 50px 20px;
+  margin: 50px 0;
+}
+
+.treatment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 30px auto 0 auto;
+}
+
+.treatment-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  border: 1px solid #eadecc;
+  transition: all 0.4s ease;
+}
+
+.treatment-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+  border-color: #b8860b;
+}
+
+.img-box {
+  height: 250px;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.treatment-card:hover .img-box img {
+  transform: scale(1.08);
+}
+
+/* ==========================================
+   6. Pre-Pleated Saree Collection Grid
+   ========================================== */
+main.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-bottom: 80px;
+}
+
+.saree-card {
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.saree-card:hover {
+  transform: translateY(-6px);
+  border-color: #b8860b;
+  box-shadow: 0 10px 20px rgba(184, 134, 11, 0.15);
+}
+
+.saree-card .image-wrapper {
+  height: 320px;
+}
+
+/* ==========================================
+   7. Mobile Responsiveness
+   ========================================== */
+@media (max-width: 768px) {
+  .gallery-title, .section-title, .header h1 {
+    font-size: 1.75rem;
+  }
+  
+  .image-wrapper {
+    height: 280px;
+  }
+  
+  .saree-card .image-wrapper {
+    height: 280px;
+  }
+}
+
+
+/* Base Container Style */
+.nails-service {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card Wrapper (Handles both nails-card & saree-card) */
+.nails-card,
+.saree-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hover Effect on Cards */
+.nails-card:hover,
+.saree-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Wrapper with fixed aspect ratio */
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 100%; /* Square Aspect Ratio (1:1) */
+  overflow: hidden;
+  background-color: #f5f5f5;
+}
+
+.image-wrapper img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Subtle Image Zoom Effect on Hover */
+.nails-card:hover .image-wrapper img,
+.saree-card:hover .image-wrapper img {
+  transform: scale(1.06);
+}
+
+/* Card Details Section */
+.card-details {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

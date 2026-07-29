@@ -1,0 +1,330 @@
+/* ==========================================
+   1. GENERAL / RESET STYLES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0d0d0d;
+    /* background-color: white; */
+    color: #ffffff;
+    /* color: #000000; */
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* ==========================================
+   2. HEADER & NAVIGATION
+   ========================================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #000000;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #d4af37;
+}
+
+.logo-text h1 {
+    font-size: 20px;
+    color: #d4af37; /* Premium Gold Color */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.logo-text p {
+    font-size: 11px;
+    color: #cccccc;
+    letter-spacing: 1px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: #d4af37;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 3px;
+}
+
+/* ==========================================
+   3. HERO SECTION
+   ========================================== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65); /* Dark filter for text readability */
+    z-index: 2;
+}
+
+.hero .content {
+    position: relative;
+    z-index: 3;
+    padding: 0 20px;
+}
+
+.hero .content h1 {
+    font-size: 16px;
+    letter-spacing: 4px;
+    color: #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.hero .content h2 {
+    font-size: 42px;
+    color: #d4af37;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+.hero .content p {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+/* Book Appointment Button */
+.hero .content a {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #d4af37;
+    color: #000000;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.hero .content a:hover {
+    background-color: #f1c40f;
+    transform: scale(1.05);
+}
+
+/* ==========================================
+   4. SECONDARY HERO SECTION
+   ========================================== */
+.hero-sub {
+    background-color: #141414;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+}
+
+.hero-sub .hero-content h1 {
+    color: #d4af37;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.hero-sub .cta-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border: 2px solid #d4af37;
+    color: #d4af37;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.hero-sub .cta-btn:hover {
+    background-color: #d4af37;
+    color: #000000;
+}
+
+/* ==========================================
+   5. SERVICES GALLERY SECTION
+   ========================================== */
+.services-section {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #0d0d0d;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #d4af37;
+    margin-bottom: 5px;
+}
+
+.title-underline {
+    width: 80px;
+    height: 3px;
+    background-color: #d4af37;
+    margin: 0 auto 40px auto;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #181818;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2);
+    border-color: #d4af37;
+}
+
+.card .img-box {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.card .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .img-box img {
+    transform: scale(1.1);
+}
+
+.card-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.card-info h3 {
+    color: #d4af37;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.card-info p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* ==========================================
+   6. FOOTER SECTION
+   ========================================== */
+.footer {
+    background-color: #000000;
+    border-top: 1px solid #222;
+    padding: 40px 20px 20px 20px;
+    text-align: center;
+}
+
+.footer-box h3 {
+    color: #d4af37;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-box p {
+    color: #ccc;
+    font-size: 14px;
+    max-width: 600px;
+    margin: 5px auto;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #1a1a1a;
+    color: #666;
+    font-size: 12px;
+}
+
+/* ==========================================
+   7. RESPONSIVE DESIGN (MOBILE FRIENDLY)
+   ========================================== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .hero .content h2 {
+        font-size: 28px;
+    }
+
+    .hero .content p {
+        font-size: 14px;
+    }
+
+    .services-section {
+        padding: 40px 20px;
+    }
+}
